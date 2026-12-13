@@ -57,3 +57,5 @@ if st.session_state.entries:
         st.write(f"{number}. {item}")
 else:
     st.info("Nothing yet. Add something above!")
+    
+    
